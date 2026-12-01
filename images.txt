@@ -1,4 +1,4 @@
-linuxserver/obsidian:1.14.4
+linuxserver/obsidian:1.15.1
 ghcr.io/alexta69/metube:latest
 easychen/rsspush
 rook1e404/fusion
